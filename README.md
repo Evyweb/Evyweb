@@ -17,6 +17,7 @@ A lightweight, type-safe dependency injection container for TypeScript, with zer
 **1M+ npm downloads**
 
 [![npm version](https://img.shields.io/npm/v/@evyweb/ioctopus?style=flat-square)](https://www.npmjs.com/package/@evyweb/ioctopus)
+[![Total npm downloads](https://img.shields.io/npm/dt/@evyweb/ioctopus?style=flat-square&label=total%20downloads)](https://www.npmjs.com/package/@evyweb/ioctopus)
 [![npm downloads per month](https://img.shields.io/npm/dm/@evyweb/ioctopus?style=flat-square)](https://www.npmjs.com/package/@evyweb/ioctopus)
 [![Coverage](https://codecov.io/gh/Evyweb/ioctopus/branch/master/graph/badge.svg)](https://codecov.io/gh/Evyweb/ioctopus)
 
