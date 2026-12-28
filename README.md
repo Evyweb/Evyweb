@@ -1,6 +1,6 @@
 # Hey, I'm Evy 👋
 
-**Senior Front-End Engineer · Tech Lead · Open Source Maintainer**
+**Senior Full-Stack Engineer · Tech Lead · Open Source Maintainer**
 
 ![TDD](https://img.shields.io/badge/Test%20Driven-Development-blue)
 ![CleanCode](https://img.shields.io/badge/Clean-Coding-blue)
@@ -34,7 +34,7 @@ I design AI-assisted software development workflows that combine autonomous codi
 
 ## My stack
 
-**Front-end & full-stack**
+**Full-stack development**
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
