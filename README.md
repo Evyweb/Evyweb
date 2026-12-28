@@ -20,7 +20,7 @@ A lightweight, type-safe dependency injection container for TypeScript, with zer
 [![npm downloads per month](https://img.shields.io/npm/dm/@evyweb/ioctopus?style=flat-square)](https://www.npmjs.com/package/@evyweb/ioctopus)
 [![Coverage](https://codecov.io/gh/Evyweb/ioctopus/branch/master/graph/badge.svg)](https://codecov.io/gh/Evyweb/ioctopus)
 
-Other projects: [Simple DDD Toolkit](https://github.com/Evyweb/simple-ddd-toolkit) · [Server Action Tracker](https://github.com/Evyweb/server-action-tracker)
+Also: [Simple DDD Toolkit](https://github.com/Evyweb/simple-ddd-toolkit)
 
 ## AI-assisted engineering
 
